@@ -1,252 +1,152 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>秦皇岛靖铎科技有限公司 - 您的硅锰铁供应专家</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f3f6f9;
-            color: #333;
-        }
-
-        header {
-            background-image: url('image/background1.jpg');
-            background-size: cover;
-            background-position: center;
-            color: white;
-            text-align: center;
-            padding: 40px 0; /* 调小 padding */
-        }
-
-        header .logo {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-direction: column;
-        }
-
-        header .logo img {
-            width: 60px; /* 调小logo大小 */
-            height: auto;
-            margin-bottom: 10px; /* 减少间距 */
-        }
-
-        header h1 {
-            font-size: 2.5rem; /* 调小字体大小 */
-            background-color: rgba(0, 77, 64, 0.75);
-            display: inline-block;
-            padding: 10px 20px; /* 调小 padding */
-            border-radius: 10px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-        }
-
-        nav a {
-            color: white;
-            margin: 0 15px;
-            font-size: 1.1rem;
-            transition: color 0.3s ease;
-        }
-
-        nav a:hover {
-            color: #e0f2f1;
-        }
-
-        .container {
-            margin-top: 40px;
-        }
-
-        .card {
-            border: none;
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s ease;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-        }
-
-        .card-title {
-            color: #004d40;
-            font-weight: bold;
-        }
-
-        .btn-custom {
-            background-color: #00695c;
-            color: white;
-            border-radius: 20px;
-            padding: 10px 20px;
-            transition: background-color 0.3s ease;
-        }
-
-        .btn-custom:hover {
-            background-color: #004d40;
-        }
-
-        .about img {
-            border-radius: 10px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-        }
-
-        .about p {
-            line-height: 1.6;
-            text-align: justify;
-        }
-
-        footer {
-            background-color: #004d40;
-            color: white;
-            text-align: center;
-            padding: 15px 0;
-            margin-top: 20px;
-        }
-
-        @media (max-width: 768px) {
-            header h1 {
-                font-size: 1.8rem; /* 调小移动设备上的字体 */
-                padding: 8px 15px;
-            }
-
-            header {
-                padding: 30px 0; /* 调小移动设备上的 padding */
-            }
-
-            nav {
-                text-align: center;
-            }
-
-            .about p {
-                text-align: left;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>秦皇岛靖铎科技有限公司｜铁合金与冶金炉料供应</title>
+  <meta name="description" content="秦皇岛靖铎科技有限公司成立于2016年，主营硅锰铁、铬铁、锰铁、硅铁及铸造辅料，提供选材咨询、采购和全国物流配送服务。">
+  <link rel="icon" href="image/web/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
-
-<header>
-    <div class="logo">
-        <img src="image/logo_1.jpg" alt="Company Logo">
-        <h1>秦皇岛靖铎科技有限公司</h1>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top">
+        <img src="image/web/logo.svg" alt="" width="48" height="48">
+        <span>秦皇岛靖铎科技有限公司<small lang="en">Qinhuangdao Jingduo Technology Co., Ltd.</small></span>
+      </a>
+      <button class="menu-toggle" hidden aria-expanded="false" aria-controls="navigation" aria-label="导航菜单"></button>
+      <nav id="navigation" aria-label="主导航">
+        <a href="#top" aria-current="page">首页</a>
+        <a href="#products">产品中心</a>
+        <a href="#services">业务服务</a>
+        <a href="#about">关于我们</a>
+        <a href="#contact">联系我们</a>
+      </nav>
+      <a class="hotline phone" href="tel:+8613903352196" aria-label="致电邢经理 139 0335 2196">139 0335 2196</a>
     </div>
-</header>
+  </header>
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-    <div class="container">
-        <a class="navbar-brand" href="#">公司首页</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                    <a class="nav-link" href="#about">关于我们</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#scope">经营范围</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#services">服务</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#products">产品展示</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#contact">联系我们</a>
-                </li>
-            </ul>
+  <main>
+    <section class="hero" aria-label="主营业务" aria-roledescription="轮播图">
+      <div aria-live="polite" aria-atomic="true">
+        <div class="slide">
+          <img class="backdrop" src="image/web/alloys.webp" alt="" fetchpriority="high">
+          <div class="wrap">
+            <p class="eyebrow" lang="en">Jingduo Technology</p>
+            <h1>铁合金与冶金炉料<br>一站式供应商</h1>
+            <p class="intro">立足秦皇岛，面向全国供应<span>硅锰铁、铬铁、硅铁及铸造辅料。</span></p>
+          </div>
         </div>
+        <div class="slide" hidden>
+          <img class="backdrop" src="image/web/granules.webp" alt="" loading="lazy">
+          <div class="wrap">
+            <p class="eyebrow" lang="en">Foundry Materials</p>
+            <h2>从球化到孕育<br>按工艺选配辅料</h2>
+            <p class="intro">根据铸件材质、铁液条件和加入方式，协助确认成分与粒度。</p>
+          </div>
+        </div>
+        <div class="slide" hidden>
+          <img class="backdrop" src="image/web/storage.webp" alt="" loading="lazy">
+          <div class="wrap">
+            <p class="eyebrow" lang="en">Supply &amp; Logistics</p>
+            <h2>按需组织货源<br>协调全国配送</h2>
+            <p class="intro">从核对采购清单到安排发运，按交货地点和用料计划协调到货批次。</p>
+          </div>
+        </div>
+      </div>
+      <div class="wrap hero-actions">
+        <a class="btn primary arrow" href="products.html">浏览产品</a>
+        <a class="btn outline phone" href="#contact">联系询价</a>
+      </div>
+      <div class="wrap controls" hidden>
+        <div class="progress">
+          <strong aria-hidden="true">01</strong>
+          <button aria-label="查看铁合金与冶金炉料" aria-pressed="true"></button>
+          <button aria-label="查看铸造辅料" aria-pressed="false"></button>
+          <button aria-label="查看物流配送" aria-pressed="false"></button>
+          <span aria-hidden="true">03</span>
+        </div>
+        <div class="step">
+          <button aria-label="上一张"></button>
+          <button aria-label="下一张"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="products">
+      <div class="section-head">
+        <h2>主营产品<small lang="en">Products</small></h2>
+        <a class="more arrow" href="products.html">查看全部产品</a>
+      </div>
+      <div class="featured">
+        <a href="products.html#chromium" class="preview">
+          <h3 class="arrow">铬铁</h3>
+          <img src="image/web/chromium.webp" alt="铬铁合金块">
+        </a>
+        <a href="products.html#manganese" class="preview">
+          <h3 class="arrow">锰铁</h3>
+          <img src="image/web/manganese.webp" alt="锰铁合金块">
+        </a>
+        <a href="products.html#silicon" class="preview">
+          <h3 class="arrow">硅铁</h3>
+          <img src="image/web/silicon.webp" alt="硅铁合金块">
+        </a>
+        <a href="products.html#electrolytic" class="preview">
+          <h3 class="arrow">电解锰</h3>
+          <img src="image/web/electrolytic.webp" alt="片状电解锰">
+        </a>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="wrap" id="scope">
+        <h2>业务服务<small lang="en">Services</small></h2>
+        <div class="service-list">
+          <article>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 2 14 7-14 7L2 9Zm-14 14 14 7 14-7M2 23l14 7 14-7"/></svg>
+            <h3>选材与规格咨询</h3>
+            <p>提供生产工艺、目标成分或常用牌号，我们协助核对材料种类、元素含量和粒度要求。</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 5H5v25h22V5h-6M11 2h10v6H11Zm-1 13 2 2 4-4m3 3h4m-13 7 2 2 4-4m3 3h4"/></svg>
+            <h3>炉料采购与供应</h3>
+            <p>按采购清单组织硅锰铁、铬铁、锰铁及铸造辅料等货源，逐项确认数量、包装方式与报价。</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 24H2V6h18v18h-9m9-12h6l4 6v6h-2m-8-6h10m-10 6h2M2 12h10m-10 5h7"/><circle cx="8" cy="25" r="3"/><circle cx="25" cy="25" r="3"/></svg>
+            <h3>全国物流配送</h3>
+            <p>结合收货地址、卸货条件和计划到货时间，协调运输方式与发货批次，跟进物流进度。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section about" id="about">
+      <img loading="lazy" src="image/web/building.webp" alt="现代办公楼外景" width="1000" height="750">
+      <div>
+        <h2>关于我们<small lang="en">About us</small></h2>
+        <h3>秦皇岛靖铎科技有限公司</h3>
+        <p>公司成立于 2016 年，位于河北省秦皇岛市海港区，专注于冶金炉料贸易，面向钢铁和铸造企业供应铁合金、金属原料与铸造辅料。</p>
+        <p>我们与多家国内企业长期合作，既可按指定牌号对接采购，也可根据实际用途协助选材。不同批次的成分、粒度、包装和交期均在订货前明确。</p>
+        <a class="more arrow" href="#contact">联系业务经理</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2>联系我们<small lang="en">Contact</small></h2>
+      <p>询价时请告知产品名称、规格、采购量和收货城市，方便我们核对货源与运费。</p>
+      <address>
+        <div>邢经理 · 微信同号<a href="tel:+8613903352196">139 0335 2196</a></div>
+        <div>电话 / 传真<a href="tel:+863358504873">0335-8504873</a></div>
+        <div>业务邮箱<a href="mailto:qhdxssm@sina.com">qhdxssm@sina.com</a></div>
+        <div>公司地址<span>河北省秦皇岛市海港区健峰里5栋1101号</span></div>
+      </address>
+      <div class="legal">© 秦皇岛靖铎科技有限公司 <a href="#top">返回顶部 ↑</a></div>
     </div>
-</nav>
-
-<div class="container">
-
-    <section id="about" class="about my-5">
-        <h2 class="mb-4 text-center text-success">关于我们</h2>
-        <div class="row">
-            <div class="col-md-6">
-                <img src="image/a3002888de108134021ec22b0f48df96.jpg" class="img-fluid" alt="关于我们">
-            </div>
-            <div class="col-md-6">
-                <p>秦皇岛靖铎科技有限公司成立于2016年，是一家专注于冶金炉料产品的综合性贸易公司。我们拥有丰富的行业经验，与多家国内知名企业建立了长期合作关系。我们的愿景是成为全国领先的硅锰铁供应商，为全国客户提供高质量的冶金炉料产品。</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="scope" class="scope my-5">
-        <h2 class="mb-4 text-center text-success">经营范围</h2>
-        <div class="row d-flex align-items-stretch">
-            <div class="col-md-6 d-flex">
-                <img src="image/3_2.jpg" class="img-fluid rounded flex-grow-1" alt="经营范围" style="object-fit: cover;">
-            </div>
-            <div class="col-md-6">
-                <p>秦皇岛靖铎科技有限公司主要经营硅锰铁及其他冶金炉料产品的贸易，业务范围包括但不限于：</p>
-                <ul class="list-group list-group-flush">
-                    <li class="list-group-item">硅锰铁及合金材料的采购和销售</li>
-                    <li class="list-group-item">冶金炉料材料的技术咨询和支持</li>
-                    <li class="list-group-item">铁合金贸易服务</li>
-                    <li class="list-group-item">物流运输及供应链管理</li>
-                    <li class="list-group-item">与冶金炉料相关的其他产品的定制化服务</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <section id="services" class="services my-5">
-        <h2 class="mb-4 text-center text-success">我们的服务</h2>
-        <div class="row">
-            <div class="col-md-6">
-                <div class="card mb-4">
-                    <img src="image/1.jpg" class="card-img-top" alt="硅锰铁产品供应">
-                    <div class="card-body">
-                        <h5 class="card-title">硅锰铁产品供应</h5>
-                        <p class="card-text">提供多种规格的高品质硅锰铁产品，满足客户在不同应用领域的需求。</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6">
-                <div class="card mb-4">
-                    <img src="image/2_1.jpg" class="card-img-top" alt="全国物流支持">
-                    <div class="card-body">
-                        <h5 class="card-title">全国物流支持</h5>
-                        <p class="card-text">通过可靠的物流网络，我们确保硅锰铁产品能够安全、及时地送达全国客户手中。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="products" class="scope my-5">
-        <h2 class="mb-4 text-center text-success">产品展示</h2>
-        <div class="text-center mt-4">
-            <a href="products.html" class="btn btn-custom">查看产品展示</a>
-        </div>
-    </section>
-
-    <section id="contact" class="contact my-5">
-        <h2 class="mb-4 text-center text-success">联系我们</h2>
-        <div class="row">
-                <h3>联系方式</h3>
-                <p><strong>电话:</strong> +86 13903352196（微信同号）- 邢经理</p>
-                <p><strong>联系方式:</strong> 0335—8504873（传真同号）</p>
-                <p><strong>Email:</strong> <a href="mailto:qhdxssm@sina.com">qhdxssm@sina.com</a></p>
-                <p><strong>地址:</strong> 河北省秦皇岛市海港区健峰里5栋1101号</p>
-        </div>
-    </section>
-
-</div>
-
-<footer>
-    <p>&copy; 2024 秦皇岛靖铎科技有限公司. 版权所有.</p>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </footer>
 </body>
 </html>
